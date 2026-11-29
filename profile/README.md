@@ -6,7 +6,6 @@
 
 ### *Talk is cheap, show me the code* - // Linus Torvalds
 
-[![Repositories](https://img.shields.io/github/repo-count/Zum-s-Competitive-Programming?color=2f81f7&label=repos&style=for-the-badge)](https://github.com/orgs/Zum-s-Competitive-Programming/repositories)
 [![Follow](https://img.shields.io/github/followers/Zum-s-Competitive-Programming?color=2f81f7&label=follow&style=for-the-badge)](https://github.com/Zum-s-Competitive-Programming)
 
 [**Mission**](#-mission) — [**Projects**](#-projects) — [**Philosophy**](#-philosophy)
