@@ -12,6 +12,7 @@
 [**Mission**](#-mission) — [**Projects**](#-projects) — [**Philosophy**](#-philosophy)
 
 </div>
+
 ***
 <h3>My profiles:</h3>
   <table border="0" cellpadding="10" cellspacing="0" align="center">
@@ -52,6 +53,7 @@
       </td>
     </tr>
   </table>
+
 ***
 
 ## Mission 🎈
@@ -110,7 +112,6 @@ Code until you get an *AC*.
 
 ***
 
-***
 
 <div align="center">
 
