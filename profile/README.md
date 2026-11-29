@@ -62,8 +62,6 @@ To qualify to the ICPC Mexico finals and LATAM championship, and to become one o
 
 ***
 
-## 
-
 ### **[Competitive-Programming](https://github.com/Zum-s-Competitive-Programming/Competitive-Programming)** — *The Archive* 💾
 
 A home for accepted competitive programming solutions, kept together so ideas can be revisited and reused. Mostly works as an archive to have everysolution from multiple platforms in one single place
